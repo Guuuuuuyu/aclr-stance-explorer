@@ -1,8 +1,6 @@
 # ACLR Single-Leg Stance Explorer
 
-Yu Gu · Product Development Capstone
 
-This English application follows the two-file structure in Introduction_to_shiny.pdf. It uses seven participants with complete Visits 1, 5, and 6, renumbered S1–S7.
 
 ## Run the project
 
@@ -28,15 +26,13 @@ Keep ui.R, server.R, and data/ together. This version has no app.R. The optional
 | input$... / output$... | Connect input and output IDs |
 | runApp() | Run the two-file application directory |
 
-These correspond to Introduction_to_shiny.pdf pages 11–19 and examples on pages 27–30. Tabs and downloads are described on page 35. Statistical code uses subset(), aggregate(), merge(), reshape(), scale(), and ggplot2. One reactive() block avoids repeating the same filter. No clustering, predictive model, or complex helper framework is included.
+
 
 ## Data and purpose
 
-The reference workbook is Results_V1_V5_V6_S1-S7.xlsx, prepared from Abstract(2).xlsx supplied by Yu Gu. The app reads data/balance.csv. It uses stance duration, COP area, x/y range, and x/y SD. There are 84 condition combinations per outcome and 504 numerical values. The independent participant count remains seven.
+ It uses stance duration, COP area, x/y range, and x/y SD. There are 84 condition combinations per outcome and 504 numerical values. The independent participant count remains seven.
 
 V1 is preoperative, V5 is 24 weeks postoperative, and V6 is RTS clearance. Units are seconds, cm², and cm. Original x/y labels are retained. Directional velocities remain in the workbook but are excluded from the application pending coordinate/sign verification. COP algorithms, trial aggregation, and common analysis windows remain unverified.
-
-Original IDs S2, S3, S5, S6, S10, S11, S12 map to S1, S2, S3, S4, S5, S6, S7 respectively. The source workbook contains the mapping.
 
 Trajectories shows individual lines and group means. Limb comparison connects both limbs at the selected stage. Summary presents mean, sample SD, median, and n. Heatmap compares all six standardized outcomes for one stage/limb/vision condition. Data shows and downloads selected observations. About explains the question, source, and literature.
 
